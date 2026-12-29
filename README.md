@@ -8,6 +8,9 @@
 Chrome DevTools for Solana Transactions.
 </p>
 
+[solpoch-demo-day-1.webm](https://github.com/user-attachments/assets/b35122c5-063f-4a92-9a91-7103d5617cc2)
+
+
 <p align="center">
 <a href="https://solpoch.site/">Website</a> • 
 <a href="https://github.com/Solpoch/solpoch-chrome/releases/">Download Alpha</a>
